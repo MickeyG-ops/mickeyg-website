@@ -1,6 +1,5 @@
-// Add verified profile URLs here as you confirm them.
-// Facebook and TikTok links are intentionally not guessed or displayed until configured.
+// Verified social profile URLs supplied by Mickey G.
 window.MICKEY_G_LINKS = {
-  facebook: "",
-  tiktok: ""
+  facebook: "https://www.facebook.com/share/19ANYNtvi5/",
+  tiktok: "https://www.tiktok.com/@mickeyg.music"
 };
