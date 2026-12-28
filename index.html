@@ -24,19 +24,34 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "MusicGroup",
-    "name": "Mickey G",
-    "genre": "Hardstyle",
-    "url": "https://mickeyg-ops.github.io/mickeyg-website/",
-    "sameAs": [
-      "https://open.spotify.com/artist/5pClAHB7wOOhn4HqwnAqlT",
-      "https://www.youtube.com/@mickeyg.hardstyle",
-      "https://www.instagram.com/mickeyg.music/",
-      "https://www.facebook.com/share/19ANYNtvi5/",
-      "https://www.tiktok.com/@mickeyg.music"
+    "@graph": [
+      {
+        "@type": "MusicGroup",
+        "@id": "https://mickeyg-ops.github.io/mickeyg-website/#artist",
+        "name": "Mickey G",
+        "genre": "Hardstyle",
+        "url": "https://mickeyg-ops.github.io/mickeyg-website/",
+        "sameAs": [
+          "https://open.spotify.com/artist/5pClAHB7wOOhn4HqwnAqlT",
+          "https://www.youtube.com/@mickeyg.hardstyle",
+          "https://www.instagram.com/mickeyg.music/",
+          "https://www.facebook.com/share/19ANYNtvi5/",
+          "https://www.tiktok.com/@mickeyg.music"
+        ]
+      },
+      {
+        "@type": "MusicRecording",
+        "@id": "https://mickeyg-ops.github.io/mickeyg-website/#somebody-hear-me",
+        "name": "Somebody Hear Me",
+        "genre": "Hardstyle",
+        "url": "https://open.spotify.com/track/3d9uI4ghuTc2TAuCvGvGUH",
+        "byArtist": {
+          "@id": "https://mickeyg-ops.github.io/mickeyg-website/#artist"
+        }
+      }
     ]
   }
-  </script>
+
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
