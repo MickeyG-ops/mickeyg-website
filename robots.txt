@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://mickeyghardstyle.com/sitemap.xml
+Sitemap: https://mickeyg-ops.github.io/mickeyg-website/sitemap.xml
